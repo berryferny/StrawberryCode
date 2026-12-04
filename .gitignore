@@ -1,0 +1,7 @@
+﻿venv/
+.venv/
+__pycache__/
+media/
+*.mp4
+*.mov
+.env
