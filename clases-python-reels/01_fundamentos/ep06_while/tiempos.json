@@ -1,0 +1,642 @@
+{
+  "voz": "es-MX-DaliaNeural",
+  "velocidad": "-2%",
+  "total": 60.54,
+  "segmentos": [
+    {
+      "id": "gancho",
+      "texto": "En Python, el ciclo for sabe cuántas vueltas dar. Pero con while repites mientras algo sea verdad, como cuando juegas mientras te queden vidas.",
+      "inicio": 0.0,
+      "duracion": 10.62,
+      "fin": 10.62,
+      "palabras": [
+        {
+          "t": 0.101,
+          "d": 0.166,
+          "texto": "En"
+        },
+        {
+          "t": 0.28,
+          "d": 0.485,
+          "texto": "Páiton"
+        },
+        {
+          "t": 1.109,
+          "d": 0.128,
+          "texto": "el"
+        },
+        {
+          "t": 1.249,
+          "d": 0.37,
+          "texto": "ciclo"
+        },
+        {
+          "t": 1.632,
+          "d": 0.23,
+          "texto": "for"
+        },
+        {
+          "t": 1.874,
+          "d": 0.306,
+          "texto": "sabe"
+        },
+        {
+          "t": 2.193,
+          "d": 0.459,
+          "texto": "cuántas"
+        },
+        {
+          "t": 2.665,
+          "d": 0.421,
+          "texto": "vueltas"
+        },
+        {
+          "t": 3.098,
+          "d": 0.306,
+          "texto": "dar"
+        },
+        {
+          "t": 4.298,
+          "d": 0.153,
+          "texto": "Pero"
+        },
+        {
+          "t": 4.464,
+          "d": 0.166,
+          "texto": "con"
+        },
+        {
+          "t": 4.643,
+          "d": 0.319,
+          "texto": "guáil"
+        },
+        {
+          "t": 4.974,
+          "d": 0.472,
+          "texto": "repites"
+        },
+        {
+          "t": 5.459,
+          "d": 0.395,
+          "texto": "mientras"
+        },
+        {
+          "t": 5.867,
+          "d": 0.242,
+          "texto": "algo"
+        },
+        {
+          "t": 6.122,
+          "d": 0.217,
+          "texto": "sea"
+        },
+        {
+          "t": 6.352,
+          "d": 0.421,
+          "texto": "verdad"
+        },
+        {
+          "t": 7.092,
+          "d": 0.23,
+          "texto": "como"
+        },
+        {
+          "t": 7.334,
+          "d": 0.268,
+          "texto": "cuando"
+        },
+        {
+          "t": 7.615,
+          "d": 0.395,
+          "texto": "juegas"
+        },
+        {
+          "t": 8.023,
+          "d": 0.37,
+          "texto": "mientras"
+        },
+        {
+          "t": 8.406,
+          "d": 0.102,
+          "texto": "te"
+        },
+        {
+          "t": 8.52,
+          "d": 0.332,
+          "texto": "queden"
+        },
+        {
+          "t": 8.865,
+          "d": 0.548,
+          "texto": "vidas"
+        }
+      ]
+    },
+    {
+      "id": "codigo",
+      "texto": "Empezamos con tres vidas. While pregunta: ¿vidas es mayor que cero? Si sí, juegas un nivel y pierdes una vida.",
+      "inicio": 10.62,
+      "duracion": 10.068,
+      "fin": 20.688,
+      "palabras": [
+        {
+          "t": 0.101,
+          "d": 0.625,
+          "texto": "Empezamos"
+        },
+        {
+          "t": 0.739,
+          "d": 0.191,
+          "texto": "con"
+        },
+        {
+          "t": 0.943,
+          "d": 0.242,
+          "texto": "tres"
+        },
+        {
+          "t": 1.198,
+          "d": 0.548,
+          "texto": "vidas"
+        },
+        {
+          "t": 2.64,
+          "d": 0.37,
+          "texto": "guáil"
+        },
+        {
+          "t": 3.023,
+          "d": 0.497,
+          "texto": "pregunta"
+        },
+        {
+          "t": 3.839,
+          "d": 0.37,
+          "texto": "vidas"
+        },
+        {
+          "t": 4.222,
+          "d": 0.128,
+          "texto": "es"
+        },
+        {
+          "t": 4.362,
+          "d": 0.332,
+          "texto": "mayor"
+        },
+        {
+          "t": 4.707,
+          "d": 0.115,
+          "texto": "que"
+        },
+        {
+          "t": 4.834,
+          "d": 0.408,
+          "texto": "cero"
+        },
+        {
+          "t": 6.122,
+          "d": 0.191,
+          "texto": "Si"
+        },
+        {
+          "t": 6.327,
+          "d": 0.242,
+          "texto": "sí"
+        },
+        {
+          "t": 6.901,
+          "d": 0.37,
+          "texto": "juegas"
+        },
+        {
+          "t": 7.283,
+          "d": 0.089,
+          "texto": "un"
+        },
+        {
+          "t": 7.385,
+          "d": 0.332,
+          "texto": "nivel"
+        },
+        {
+          "t": 7.73,
+          "d": 0.064,
+          "texto": "y"
+        },
+        {
+          "t": 7.806,
+          "d": 0.472,
+          "texto": "pierdes"
+        },
+        {
+          "t": 8.291,
+          "d": 0.179,
+          "texto": "una"
+        },
+        {
+          "t": 8.482,
+          "d": 0.383,
+          "texto": "vida"
+        }
+      ]
+    },
+    {
+      "id": "vueltas",
+      "texto": "Vuelta uno: tres mayor que cero, verdad. Bajas a dos. Vuelta dos: sigues vivo. Bajas a uno. Vuelta tres: última oportunidad. Bajas a cero. Ahora, cero mayor que cero: falso. Se acaba el ciclo y sale: Game Over.",
+      "inicio": 20.688,
+      "duracion": 22.956,
+      "fin": 43.644,
+      "palabras": [
+        {
+          "t": 0.101,
+          "d": 0.434,
+          "texto": "Vuelta"
+        },
+        {
+          "t": 0.547,
+          "d": 0.332,
+          "texto": "uno"
+        },
+        {
+          "t": 1.223,
+          "d": 0.217,
+          "texto": "tres"
+        },
+        {
+          "t": 1.453,
+          "d": 0.344,
+          "texto": "mayor"
+        },
+        {
+          "t": 1.81,
+          "d": 0.115,
+          "texto": "que"
+        },
+        {
+          "t": 1.938,
+          "d": 0.357,
+          "texto": "cero"
+        },
+        {
+          "t": 2.486,
+          "d": 0.472,
+          "texto": "verdad"
+        },
+        {
+          "t": 3.852,
+          "d": 0.459,
+          "texto": "Bajas"
+        },
+        {
+          "t": 4.324,
+          "d": 0.051,
+          "texto": "a"
+        },
+        {
+          "t": 4.388,
+          "d": 0.446,
+          "texto": "dos"
+        },
+        {
+          "t": 5.727,
+          "d": 0.434,
+          "texto": "Vuelta"
+        },
+        {
+          "t": 6.173,
+          "d": 0.344,
+          "texto": "dos"
+        },
+        {
+          "t": 6.837,
+          "d": 0.434,
+          "texto": "sigues"
+        },
+        {
+          "t": 7.283,
+          "d": 0.37,
+          "texto": "vivo"
+        },
+        {
+          "t": 8.533,
+          "d": 0.497,
+          "texto": "Bajas"
+        },
+        {
+          "t": 9.043,
+          "d": 0.077,
+          "texto": "a"
+        },
+        {
+          "t": 9.133,
+          "d": 0.408,
+          "texto": "uno"
+        },
+        {
+          "t": 10.421,
+          "d": 0.408,
+          "texto": "Vuelta"
+        },
+        {
+          "t": 10.842,
+          "d": 0.408,
+          "texto": "tres"
+        },
+        {
+          "t": 11.492,
+          "d": 0.395,
+          "texto": "última"
+        },
+        {
+          "t": 11.9,
+          "d": 0.804,
+          "texto": "oportunidad"
+        },
+        {
+          "t": 13.584,
+          "d": 0.459,
+          "texto": "Bajas"
+        },
+        {
+          "t": 14.056,
+          "d": 0.064,
+          "texto": "a"
+        },
+        {
+          "t": 14.133,
+          "d": 0.434,
+          "texto": "cero"
+        },
+        {
+          "t": 15.446,
+          "d": 0.51,
+          "texto": "Ahora"
+        },
+        {
+          "t": 16.314,
+          "d": 0.268,
+          "texto": "cero"
+        },
+        {
+          "t": 16.594,
+          "d": 0.383,
+          "texto": "mayor"
+        },
+        {
+          "t": 16.99,
+          "d": 0.115,
+          "texto": "que"
+        },
+        {
+          "t": 17.117,
+          "d": 0.357,
+          "texto": "cero"
+        },
+        {
+          "t": 17.793,
+          "d": 0.485,
+          "texto": "falso"
+        },
+        {
+          "t": 19.171,
+          "d": 0.153,
+          "texto": "Se"
+        },
+        {
+          "t": 19.337,
+          "d": 0.306,
+          "texto": "acaba"
+        },
+        {
+          "t": 19.656,
+          "d": 0.115,
+          "texto": "el"
+        },
+        {
+          "t": 19.783,
+          "d": 0.446,
+          "texto": "ciclo"
+        },
+        {
+          "t": 20.242,
+          "d": 0.077,
+          "texto": "y"
+        },
+        {
+          "t": 20.332,
+          "d": 0.395,
+          "texto": "sale"
+        },
+        {
+          "t": 20.969,
+          "d": 0.37,
+          "texto": "Guéim"
+        },
+        {
+          "t": 21.352,
+          "d": 0.408,
+          "texto": "Óver"
+        }
+      ]
+    },
+    {
+      "id": "tip",
+      "texto": "Ojo: si olvidas restar la vida, la condición nunca será falsa y tu programa se traba para siempre. ¡Siempre actualiza la variable!",
+      "inicio": 43.644,
+      "duracion": 9.732,
+      "fin": 53.376,
+      "palabras": [
+        {
+          "t": 0.101,
+          "d": 0.383,
+          "texto": "Ojo"
+        },
+        {
+          "t": 0.764,
+          "d": 0.14,
+          "texto": "si"
+        },
+        {
+          "t": 0.917,
+          "d": 0.421,
+          "texto": "olvidas"
+        },
+        {
+          "t": 1.351,
+          "d": 0.332,
+          "texto": "restar"
+        },
+        {
+          "t": 1.695,
+          "d": 0.089,
+          "texto": "la"
+        },
+        {
+          "t": 1.797,
+          "d": 0.293,
+          "texto": "vida"
+        },
+        {
+          "t": 2.435,
+          "d": 0.064,
+          "texto": "la"
+        },
+        {
+          "t": 2.512,
+          "d": 0.523,
+          "texto": "condición"
+        },
+        {
+          "t": 3.047,
+          "d": 0.268,
+          "texto": "nunca"
+        },
+        {
+          "t": 3.328,
+          "d": 0.255,
+          "texto": "será"
+        },
+        {
+          "t": 3.596,
+          "d": 0.434,
+          "texto": "falsa"
+        },
+        {
+          "t": 4.042,
+          "d": 0.064,
+          "texto": "y"
+        },
+        {
+          "t": 4.119,
+          "d": 0.115,
+          "texto": "tu"
+        },
+        {
+          "t": 4.246,
+          "d": 0.497,
+          "texto": "programa"
+        },
+        {
+          "t": 4.757,
+          "d": 0.179,
+          "texto": "se"
+        },
+        {
+          "t": 4.948,
+          "d": 0.268,
+          "texto": "traba"
+        },
+        {
+          "t": 5.229,
+          "d": 0.204,
+          "texto": "para"
+        },
+        {
+          "t": 5.445,
+          "d": 0.485,
+          "texto": "siempre"
+        },
+        {
+          "t": 6.811,
+          "d": 0.421,
+          "texto": "Siempre"
+        },
+        {
+          "t": 7.245,
+          "d": 0.587,
+          "texto": "actualiza"
+        },
+        {
+          "t": 7.844,
+          "d": 0.089,
+          "texto": "la"
+        },
+        {
+          "t": 7.946,
+          "d": 0.574,
+          "texto": "variable"
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "texto": "¿Qué tema explicamos con juegos? Déjalo en comentarios y sígueme para más Strawberry Code.",
+      "inicio": 53.376,
+      "duracion": 7.164,
+      "fin": 60.54,
+      "palabras": [
+        {
+          "t": 0.101,
+          "d": 0.166,
+          "texto": "Qué"
+        },
+        {
+          "t": 0.28,
+          "d": 0.204,
+          "texto": "tema"
+        },
+        {
+          "t": 0.496,
+          "d": 0.676,
+          "texto": "explicamos"
+        },
+        {
+          "t": 1.185,
+          "d": 0.179,
+          "texto": "con"
+        },
+        {
+          "t": 1.377,
+          "d": 0.574,
+          "texto": "juegos"
+        },
+        {
+          "t": 2.844,
+          "d": 0.408,
+          "texto": "Déjalo"
+        },
+        {
+          "t": 3.265,
+          "d": 0.077,
+          "texto": "en"
+        },
+        {
+          "t": 3.355,
+          "d": 0.702,
+          "texto": "comentarios"
+        },
+        {
+          "t": 4.069,
+          "d": 0.051,
+          "texto": "y"
+        },
+        {
+          "t": 4.133,
+          "d": 0.446,
+          "texto": "sígueme"
+        },
+        {
+          "t": 4.592,
+          "d": 0.204,
+          "texto": "para"
+        },
+        {
+          "t": 4.809,
+          "d": 0.306,
+          "texto": "más"
+        },
+        {
+          "t": 5.128,
+          "d": 0.536,
+          "texto": "Estróberi"
+        },
+        {
+          "t": 5.676,
+          "d": 0.281,
+          "texto": "Cod"
+        }
+      ]
+    }
+  ]
+}

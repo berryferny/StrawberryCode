@@ -1,46 +1,46 @@
 {
   "voz": "es-MX-DaliaNeural",
-  "velocidad": "+4%",
-  "duracion_total": 43.296,
+  "velocidad": "-2%",
+  "duracion_total": 45.936,
   "segmentos": [
     {
       "indice": 0,
       "nombre": "intro",
       "inicio": 0.0,
-      "duracion": 8.832,
-      "fin": 8.832,
-      "texto": "Imagina preparar tres malteadas una por una a mano. Con un bucle for en Python repites el mismo paso por cada elemento de una lista."
+      "duracion": 9.336,
+      "fin": 9.336,
+      "texto": "Imagina preparar tres malteadas una por una a mano. Con un ciclo for en páiton repites el mismo paso por cada elemento de una lista."
     },
     {
       "indice": 1,
       "nombre": "editor",
-      "inicio": 8.832,
-      "duracion": 6.408,
-      "fin": 15.24,
-      "texto": "Aquí tenemos la lista sabores con fresa, mango y uva, y un bucle for que recorre cada sabor."
+      "inicio": 9.336,
+      "duracion": 6.84,
+      "fin": 16.176,
+      "texto": "Aquí tenemos la lista sabores con fresa, mango y uva, y un ciclo for que recorre cada sabor."
     },
     {
       "indice": 2,
       "nombre": "vueltas",
-      "inicio": 15.24,
-      "duracion": 12.504,
-      "fin": 27.744,
+      "inicio": 16.176,
+      "duracion": 13.272,
+      "fin": 29.448,
       "texto": "Primera vuelta, sabor vale fresa y se imprime Preparando fresa. Segunda vuelta, mango, y se imprime Preparando mango. Tercera vuelta, uva, y se imprime Preparando uva."
     },
     {
       "indice": 3,
       "nombre": "resultado",
-      "inicio": 27.744,
-      "duracion": 4.584,
-      "fin": 32.328,
+      "inicio": 29.448,
+      "duracion": 4.848,
+      "fin": 34.296,
       "texto": "En tres vueltas con dos líneas de código quedó listo todo el recorrido."
     },
     {
       "indice": 4,
       "nombre": "resumen",
-      "inicio": 32.328,
-      "duracion": 10.968,
-      "fin": 43.296,
+      "inicio": 34.296,
+      "duracion": 11.64,
+      "fin": 45.936,
       "texto": "Recuerda: for recorre una lista, la sangría marca lo que se repite en cada vuelta, y range de tres cuenta cero, uno y dos. Sígueme para más en Strawberry Code."
     }
   ]

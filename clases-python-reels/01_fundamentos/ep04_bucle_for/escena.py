@@ -3,8 +3,8 @@
 escena.py  ·  @strawberry_bits  ·  #StrawberryCode  ·  EP. 04: El bucle for en Python
 
 Flujo de trabajo (en este orden):
-    1) python voz.py                                   -> voz.mp3 + tiempos.json
-    2) manim -r 1080,1920 --fps 30 escena.py EP04BucleFor
+    1) python voz.py                        -> voz.mp3 + tiempos.json
+    2) manim escena.py EP04BucleFor
 
 Si no existe tiempos.json / voz.mp3 la escena se renderiza igual con duraciones por defecto.
 
@@ -215,7 +215,7 @@ class EP04BucleFor(Scene):
             with open(os.path.join(AQUI, "tiempos.json"), encoding="utf-8") as f:
                 self.dur = [s["duracion"] for s in json.load(f)["segmentos"]]
         except Exception:
-            self.dur = [10.0, 7.0, 11.5, 6.5, 10.5]
+            self.dur = [10.5, 7.5, 12.0, 7.0, 11.0]
         self.ini, acc = [], 0.0
         for d in self.dur:
             self.ini.append(acc)
@@ -227,7 +227,7 @@ class EP04BucleFor(Scene):
         if resto > 0.02:
             self.wait(resto)
 
-    def limpiar(self, run_time=0.45):
+    def limpiar(self, run_time=0.55):
         extra = [m for m in self.mobjects if m not in self.base]
         if extra:
             self.play(*[FadeOut(m) for m in extra], run_time=run_time)
@@ -267,7 +267,7 @@ class EP04BucleFor(Scene):
         if os.path.exists(audio):
             self.add_sound(audio)
 
-        self.play(FadeIn(self.cabecera(), shift=DOWN * 0.3), run_time=0.7)
+        self.play(FadeIn(self.cabecera(), shift=DOWN * 0.3), run_time=0.8)
         self.base = list(self.mobjects)
 
         self.seccion_intro()
@@ -275,7 +275,7 @@ class EP04BucleFor(Scene):
         self.seccion_vueltas()
         self.seccion_resultado()
         self.seccion_resumen()
-        self.wait(0.35)
+        self.wait(0.4)
 
         if FALTANTES:
             print("\n[assets] No encontré estos PNG (se usó un recuadro en su lugar): "
@@ -284,16 +284,16 @@ class EP04BucleFor(Scene):
     # ───────── 1 · Analogía: a mano vs. con for ─────────
     def seccion_intro(self):
         titulo = T("El bucle for en Python", 60, TEXTO, "BOLD", maxw=7.8, t2c={"for": ROSA}).move_to([0, 4.75, 0])
-        self.play(Write(titulo), run_time=1.0)
+        self.play(Write(titulo), run_time=1.15)
 
         chip_a = chip("a mano", LAV).move_to([-3.2, 3.55, 0])
         xs_a = [-2.4, 0.0, 2.4]
         vasos_a = [imagen("vaso_fresa.png", 2.0).move_to([x, 2.1, 0]) for x in xs_a]
         marcas = [insignia(i + 1).move_to(v.get_center() + np.array([0.75, 0.9, 0])) for i, v in enumerate(vasos_a)]
-        self.play(FadeIn(chip_a, shift=RIGHT * 0.2), run_time=0.35)
+        self.play(FadeIn(chip_a, shift=RIGHT * 0.2), run_time=0.45)
         for i, f in enumerate([0.08, 0.20, 0.32]):
             self.en(0, f)
-            self.play(FadeIn(vasos_a[i], shift=UP * 0.3), GrowFromCenter(marcas[i]), run_time=0.45)
+            self.play(FadeIn(vasos_a[i], shift=UP * 0.3), GrowFromCenter(marcas[i]), run_time=0.55)
 
         self.en(0, 0.52)
         chip_b = chip("con for", ROSA).move_to([-3.1, 0.15, 0])
@@ -305,16 +305,16 @@ class EP04BucleFor(Scene):
         xs_b = [-1.0, 1.2, 3.4]
         vasos_b = [imagen("vaso_fresa.png", 1.7).move_to([x, -2.0, 0]) for x in xs_b]
 
-        self.play(FadeIn(chip_b, shift=RIGHT * 0.2), FadeIn(lazo), FadeIn(canasta, shift=UP * 0.3), run_time=0.6)
+        self.play(FadeIn(chip_b, shift=RIGHT * 0.2), FadeIn(lazo), FadeIn(canasta, shift=UP * 0.3), run_time=0.7)
         self.en(0, 0.72)
-        self.play(LaggedStart(*[FadeIn(v, shift=UP * 0.3) for v in vasos_b], lag_ratio=0.22), run_time=0.95)
+        self.play(LaggedStart(*[FadeIn(v, shift=UP * 0.3) for v in vasos_b], lag_ratio=0.25), run_time=1.1)
 
         self.en(0, 0.88)
         regla_txt = T("mismo paso · cada elemento", 30, LAV, "BOLD")
         regla = VGroup(RoundedRectangle(corner_radius=0.35, width=regla_txt.width + 0.9, height=0.8, fill_color=LAV,
                                         fill_opacity=0.12, stroke_color=LAV, stroke_width=2),
                        regla_txt).move_to([0, -4.5, 0])
-        self.play(FadeIn(regla, shift=UP * 0.2), run_time=0.45)
+        self.play(FadeIn(regla, shift=UP * 0.2), run_time=0.55)
         self.en(0, 1.0)
         lazo.clear_updaters()
 
@@ -370,15 +370,15 @@ class EP04BucleFor(Scene):
         self.resaltado = resaltado
         self.codigo = codigo
 
-        self.play(FadeIn(card, shift=UP * 0.3), FadeIn(dots), FadeIn(nombre), run_time=0.6)
-        self.play(Write(codigo), run_time=1.5)
+        self.play(FadeIn(card, shift=UP * 0.3), FadeIn(dots), FadeIn(nombre), run_time=0.7)
+        self.play(Write(codigo), run_time=1.75)
 
         hl0 = resaltado(0, MENTA)
-        self.play(FadeIn(hl0), run_time=0.35)
+        self.play(FadeIn(hl0), run_time=0.45)
         self.en(1, 0.35)
-        self.play(LaggedStart(*[FadeIn(t, shift=UP * 0.25) for t in self.tarjetas], lag_ratio=0.22), run_time=1.0)
+        self.play(LaggedStart(*[FadeIn(t, shift=UP * 0.25) for t in self.tarjetas], lag_ratio=0.25), run_time=1.15)
         self.play(FadeOut(hl0), FadeIn(self.var_caja), FadeIn(self.vuelta_txt), FadeIn(self.var_txt),
-                  FadeIn(self.term), run_time=0.55)
+                  FadeIn(self.term), run_time=0.65)
         self.en(1, 1.0)
 
     def _var_mk(self, sabor, color=ROSA):
@@ -394,18 +394,22 @@ class EP04BucleFor(Scene):
     # ───────── 3 · Las tres vueltas ─────────
     def seccion_vueltas(self):
         self.en(2, 0.02)
-        self.play(FadeIn(self.hl), run_time=0.25)
+        self.play(FadeIn(self.hl), run_time=0.3)
 
         def vuelta(i):
             sab, col, tarj = SABORES[i], COLORES[i], self.tarjetas[i]
             nuevo_var, nueva_vuelta = self._var_mk(sab), self._vuelta_mk(i + 1)
+
+            self.play(FadeOut(self.var_txt), FadeOut(self.vuelta_txt), run_time=0.2)
+
             self.play(
                 self.hl.animate.move_to([0, self.y_linea(2), 0]).set_fill(ROSA, 0.16),
                 tarj[0].animate.set_stroke(col, 4),
                 tarj.animate.shift(UP * 0.15),
-                FadeOut(self.var_txt), FadeIn(nuevo_var),
-                FadeOut(self.vuelta_txt), FadeIn(nueva_vuelta),
-                run_time=0.45)
+                FadeIn(nuevo_var),
+                FadeIn(nueva_vuelta),
+                run_time=0.5,
+            )
             self.var_txt, self.vuelta_txt = nuevo_var, nueva_vuelta
 
             linea = MarkupText(_s("&gt;", ROSA) + f"  Preparando: {sab}", font=FONT_CODE, font_size=28, color=col)
@@ -415,12 +419,17 @@ class EP04BucleFor(Scene):
                 self.hl.animate.move_to([0, self.y_linea(3), 0]).set_fill(MENTA, 0.16),
                 tarj[1].animate.scale(1.12),
                 FadeIn(linea, shift=RIGHT * 0.25),
-                run_time=0.45)
+                run_time=0.55,
+            )
 
-            self.play(tarj[0].animate.set_stroke(DIM, 2.5), tarj[1].animate.scale(1 / 1.12),
-                      tarj.animate.shift(DOWN * 0.15), run_time=0.25)
+            self.play(
+                tarj[0].animate.set_stroke(DIM, 2.5),
+                tarj[1].animate.scale(1 / 1.12),
+                tarj.animate.shift(DOWN * 0.15),
+                run_time=0.3,
+            )
 
-        for i, f in enumerate([0.05, 0.36, 0.67]):
+        for i, f in enumerate([0.04, 0.35, 0.66]):
             self.en(2, f)
             vuelta(i)
         self.en(2, 1.0)
@@ -433,10 +442,10 @@ class EP04BucleFor(Scene):
                                        fill_opacity=0.12, stroke_color=MENTA, stroke_width=2),
                       pill_txt).move_to([0, self.var_y, 0])
         self.play(FadeOut(self.hl), FadeOut(self.var_caja), FadeOut(self.var_txt), FadeOut(self.vuelta_txt),
-                  FadeIn(pill, shift=UP * 0.2), run_time=0.5)
+                  FadeIn(pill, shift=UP * 0.2), run_time=0.65)
         self.en(3, 0.25)
         self.play(LaggedStart(*[Indicate(l, color=c, scale_factor=1.06)
-                                for l, c in zip(self.term_lineas, COLORES)], lag_ratio=0.45), run_time=1.5)
+                                for l, c in zip(self.term_lineas, COLORES)], lag_ratio=0.5), run_time=1.8)
         self.en(3, 1.0)
 
     # ───────── 5 · Resumen + cierre ─────────
@@ -469,14 +478,14 @@ class EP04BucleFor(Scene):
         cta = VGroup(fresa_cta, cta_txt).arrange(RIGHT, buff=0.4).move_to([0, -4.95, 0])
 
         self.en(4, 0.04)
-        self.play(FadeIn(titulo, shift=DOWN * 0.2), FadeIn(c1, shift=UP * 0.3), run_time=0.6)
+        self.play(FadeIn(titulo, shift=DOWN * 0.2), FadeIn(c1, shift=UP * 0.3), run_time=0.75)
         self.en(4, 0.24)
-        self.play(FadeIn(c2, shift=UP * 0.3), run_time=0.55)
+        self.play(FadeIn(c2, shift=UP * 0.3), run_time=0.7)
         self.en(4, 0.46)
-        self.play(FadeIn(c3, shift=UP * 0.3), run_time=0.55)
+        self.play(FadeIn(c3, shift=UP * 0.3), run_time=0.7)
         self.en(4, 0.62)
-        self.play(FadeIn(regla, shift=UP * 0.2), run_time=0.55)
+        self.play(FadeIn(regla, shift=UP * 0.2), run_time=0.7)
         self.en(4, 0.80)
-        self.play(FadeIn(cta, shift=UP * 0.3), run_time=0.55)
-        self.play(Wiggle(fresa_cta, scale_value=1.15, rotation_angle=0.08 * TAU), run_time=0.8)
+        self.play(FadeIn(cta, shift=UP * 0.3), run_time=0.7)
+        self.play(Wiggle(fresa_cta, scale_value=1.15, rotation_angle=0.08 * TAU), run_time=0.9)
         self.en(4, 1.0)

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-voz.py  ·  @strawberry_bits  ·  #StrawberryCode  ·  EP. 04: El bucle for en Python
+voz.py  ·  @strawberry_bits  ·  #StrawberryCode  ·  EP. 04: El ciclo for en Python
 
 Genera:
     - voz.mp3
@@ -15,18 +15,18 @@ import edge_tts
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 VOZ = "es-MX-DaliaNeural"
-VELOCIDAD = "+4%"
+VELOCIDAD = "-2%"
 
 SEGMENTOS = [
     (
         "intro",
         "Imagina preparar tres malteadas una por una a mano. "
-        "Con un bucle for en Python repites el mismo paso por cada elemento de una lista."
+        "Con un ciclo for en páiton repites el mismo paso por cada elemento de una lista."
     ),
     (
         "editor",
         "Aquí tenemos la lista sabores con fresa, mango y uva, "
-        "y un bucle for que recorre cada sabor."
+        "y un ciclo for que recorre cada sabor."
     ),
     (
         "vueltas",

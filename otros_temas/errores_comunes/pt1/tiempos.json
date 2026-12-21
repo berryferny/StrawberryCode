@@ -1,0 +1,660 @@
+{
+  "voz": "es-MX-DaliaNeural",
+  "velocidad": "-2%",
+  "total": 64.86,
+  "segmentos": [
+    {
+      "id": "gancho",
+      "texto": "Cinco errores que todos cometemos en Python. Y sí, Python siempre reacciona muy dramático.",
+      "inicio": 0.0,
+      "duracion": 7.98,
+      "fin": 7.98,
+      "palabras": [
+        {
+          "t": 0.101,
+          "d": 0.383,
+          "texto": "Cinco"
+        },
+        {
+          "t": 0.496,
+          "d": 0.421,
+          "texto": "errores"
+        },
+        {
+          "t": 0.93,
+          "d": 0.179,
+          "texto": "que"
+        },
+        {
+          "t": 1.121,
+          "d": 0.332,
+          "texto": "todos"
+        },
+        {
+          "t": 1.466,
+          "d": 0.587,
+          "texto": "cometemos"
+        },
+        {
+          "t": 2.065,
+          "d": 0.128,
+          "texto": "en"
+        },
+        {
+          "t": 2.206,
+          "d": 0.6,
+          "texto": "Páiton"
+        },
+        {
+          "t": 3.699,
+          "d": 0.102,
+          "texto": "Y"
+        },
+        {
+          "t": 3.814,
+          "d": 0.281,
+          "texto": "sí"
+        },
+        {
+          "t": 4.401,
+          "d": 0.472,
+          "texto": "Páiton"
+        },
+        {
+          "t": 4.885,
+          "d": 0.357,
+          "texto": "siempre"
+        },
+        {
+          "t": 5.255,
+          "d": 0.561,
+          "texto": "reacciona"
+        },
+        {
+          "t": 5.829,
+          "d": 0.255,
+          "texto": "muy"
+        },
+        {
+          "t": 6.097,
+          "d": 0.702,
+          "texto": "dramático"
+        }
+      ]
+    },
+    {
+      "id": "mayusculas",
+      "texto": "Uno: mayúsculas. Para Python, Sabores y sabores son dos personas distintas. Resultado: NameError. Escríbelo igualito y listo.",
+      "inicio": 7.98,
+      "duracion": 12.78,
+      "fin": 20.76,
+      "palabras": [
+        {
+          "t": 0.101,
+          "d": 0.357,
+          "texto": "Uno"
+        },
+        {
+          "t": 0.726,
+          "d": 0.918,
+          "texto": "mayúsculas"
+        },
+        {
+          "t": 2.538,
+          "d": 0.191,
+          "texto": "Para"
+        },
+        {
+          "t": 2.742,
+          "d": 0.536,
+          "texto": "Páiton"
+        },
+        {
+          "t": 3.61,
+          "d": 0.485,
+          "texto": "Sabores"
+        },
+        {
+          "t": 4.107,
+          "d": 0.038,
+          "texto": "y"
+        },
+        {
+          "t": 4.158,
+          "d": 0.446,
+          "texto": "sabores"
+        },
+        {
+          "t": 4.617,
+          "d": 0.242,
+          "texto": "son"
+        },
+        {
+          "t": 4.872,
+          "d": 0.204,
+          "texto": "dos"
+        },
+        {
+          "t": 5.089,
+          "d": 0.459,
+          "texto": "personas"
+        },
+        {
+          "t": 5.561,
+          "d": 0.74,
+          "texto": "distintas"
+        },
+        {
+          "t": 7.194,
+          "d": 0.74,
+          "texto": "Resultado"
+        },
+        {
+          "t": 8.176,
+          "d": 0.37,
+          "texto": "Néim"
+        },
+        {
+          "t": 8.559,
+          "d": 0.408,
+          "texto": "Érror"
+        },
+        {
+          "t": 9.847,
+          "d": 0.587,
+          "texto": "Escríbelo"
+        },
+        {
+          "t": 10.446,
+          "d": 0.587,
+          "texto": "igualito"
+        },
+        {
+          "t": 11.046,
+          "d": 0.064,
+          "texto": "y"
+        },
+        {
+          "t": 11.122,
+          "d": 0.459,
+          "texto": "listo"
+        }
+      ]
+    },
+    {
+      "id": "infinito",
+      "texto": "Dos: el ciclo infinito. Si nunca sumas uno a vasos, sirve malteadas para siempre. Agrega vasos más igual uno.",
+      "inicio": 20.76,
+      "duracion": 10.404,
+      "fin": 31.164,
+      "palabras": [
+        {
+          "t": 0.101,
+          "d": 0.485,
+          "texto": "Dos"
+        },
+        {
+          "t": 0.841,
+          "d": 0.179,
+          "texto": "el"
+        },
+        {
+          "t": 1.032,
+          "d": 0.37,
+          "texto": "ciclo"
+        },
+        {
+          "t": 1.415,
+          "d": 0.612,
+          "texto": "infinito"
+        },
+        {
+          "t": 2.908,
+          "d": 0.191,
+          "texto": "Si"
+        },
+        {
+          "t": 3.112,
+          "d": 0.319,
+          "texto": "nunca"
+        },
+        {
+          "t": 3.444,
+          "d": 0.446,
+          "texto": "sumas"
+        },
+        {
+          "t": 3.903,
+          "d": 0.191,
+          "texto": "uno"
+        },
+        {
+          "t": 4.107,
+          "d": 0.025,
+          "texto": "a"
+        },
+        {
+          "t": 4.145,
+          "d": 0.421,
+          "texto": "vasos"
+        },
+        {
+          "t": 4.847,
+          "d": 0.293,
+          "texto": "sirve"
+        },
+        {
+          "t": 5.153,
+          "d": 0.6,
+          "texto": "malteadas"
+        },
+        {
+          "t": 5.765,
+          "d": 0.179,
+          "texto": "para"
+        },
+        {
+          "t": 5.957,
+          "d": 0.472,
+          "texto": "siempre"
+        },
+        {
+          "t": 7.321,
+          "d": 0.485,
+          "texto": "Agrega"
+        },
+        {
+          "t": 7.819,
+          "d": 0.408,
+          "texto": "vasos"
+        },
+        {
+          "t": 8.24,
+          "d": 0.293,
+          "texto": "más"
+        },
+        {
+          "t": 8.546,
+          "d": 0.344,
+          "texto": "igual"
+        },
+        {
+          "t": 8.903,
+          "d": 0.306,
+          "texto": "uno"
+        }
+      ]
+    },
+    {
+      "id": "dos_puntos",
+      "texto": "Tres: sin dos puntos ni sangría, Python se ofende. Ponle sus dos puntos y deja espacio antes del print.",
+      "inicio": 31.164,
+      "duracion": 8.748,
+      "fin": 39.912,
+      "palabras": [
+        {
+          "t": 0.101,
+          "d": 0.37,
+          "texto": "Tres"
+        },
+        {
+          "t": 0.803,
+          "d": 0.191,
+          "texto": "sin"
+        },
+        {
+          "t": 1.007,
+          "d": 0.23,
+          "texto": "dos"
+        },
+        {
+          "t": 1.249,
+          "d": 0.395,
+          "texto": "puntos"
+        },
+        {
+          "t": 1.657,
+          "d": 0.128,
+          "texto": "ni"
+        },
+        {
+          "t": 1.797,
+          "d": 0.574,
+          "texto": "sangría"
+        },
+        {
+          "t": 2.703,
+          "d": 0.485,
+          "texto": "Páiton"
+        },
+        {
+          "t": 3.2,
+          "d": 0.089,
+          "texto": "se"
+        },
+        {
+          "t": 3.303,
+          "d": 0.459,
+          "texto": "ofende"
+        },
+        {
+          "t": 4.643,
+          "d": 0.281,
+          "texto": "Ponle"
+        },
+        {
+          "t": 4.936,
+          "d": 0.23,
+          "texto": "sus"
+        },
+        {
+          "t": 5.179,
+          "d": 0.217,
+          "texto": "dos"
+        },
+        {
+          "t": 5.408,
+          "d": 0.446,
+          "texto": "puntos"
+        },
+        {
+          "t": 5.867,
+          "d": 0.064,
+          "texto": "y"
+        },
+        {
+          "t": 5.944,
+          "d": 0.242,
+          "texto": "deja"
+        },
+        {
+          "t": 6.199,
+          "d": 0.536,
+          "texto": "espacio"
+        },
+        {
+          "t": 6.747,
+          "d": 0.281,
+          "texto": "antes"
+        },
+        {
+          "t": 7.041,
+          "d": 0.14,
+          "texto": "del"
+        },
+        {
+          "t": 7.194,
+          "d": 0.344,
+          "texto": "print"
+        }
+      ]
+    },
+    {
+      "id": "igual",
+      "texto": "Cuatro: un igual guarda, dos iguales preguntan. Si preguntas con uno, Python se confunde. Usa doble igual.",
+      "inicio": 39.912,
+      "duracion": 9.972,
+      "fin": 49.884,
+      "palabras": [
+        {
+          "t": 0.101,
+          "d": 0.395,
+          "texto": "Cuatro"
+        },
+        {
+          "t": 0.726,
+          "d": 0.14,
+          "texto": "un"
+        },
+        {
+          "t": 0.879,
+          "d": 0.306,
+          "texto": "igual"
+        },
+        {
+          "t": 1.198,
+          "d": 0.344,
+          "texto": "guarda"
+        },
+        {
+          "t": 1.861,
+          "d": 0.268,
+          "texto": "dos"
+        },
+        {
+          "t": 2.142,
+          "d": 0.485,
+          "texto": "iguales"
+        },
+        {
+          "t": 2.639,
+          "d": 0.587,
+          "texto": "preguntan"
+        },
+        {
+          "t": 4.107,
+          "d": 0.166,
+          "texto": "Si"
+        },
+        {
+          "t": 4.286,
+          "d": 0.51,
+          "texto": "preguntas"
+        },
+        {
+          "t": 4.809,
+          "d": 0.179,
+          "texto": "con"
+        },
+        {
+          "t": 5.0,
+          "d": 0.281,
+          "texto": "uno"
+        },
+        {
+          "t": 5.574,
+          "d": 0.485,
+          "texto": "Páiton"
+        },
+        {
+          "t": 6.071,
+          "d": 0.115,
+          "texto": "se"
+        },
+        {
+          "t": 6.199,
+          "d": 0.6,
+          "texto": "confunde"
+        },
+        {
+          "t": 7.691,
+          "d": 0.306,
+          "texto": "Usa"
+        },
+        {
+          "t": 8.01,
+          "d": 0.344,
+          "texto": "doble"
+        },
+        {
+          "t": 8.367,
+          "d": 0.408,
+          "texto": "igual"
+        }
+      ]
+    },
+    {
+      "id": "indice",
+      "texto": "Cinco: las listas empiezan en cero. Pedir el índice dos es pedir una malteada que no existe. Usa el uno.",
+      "inicio": 49.884,
+      "duracion": 9.42,
+      "fin": 59.304,
+      "palabras": [
+        {
+          "t": 0.101,
+          "d": 0.472,
+          "texto": "Cinco"
+        },
+        {
+          "t": 0.866,
+          "d": 0.179,
+          "texto": "las"
+        },
+        {
+          "t": 1.058,
+          "d": 0.408,
+          "texto": "listas"
+        },
+        {
+          "t": 1.479,
+          "d": 0.523,
+          "texto": "empiezan"
+        },
+        {
+          "t": 2.014,
+          "d": 0.14,
+          "texto": "en"
+        },
+        {
+          "t": 2.167,
+          "d": 0.37,
+          "texto": "cero"
+        },
+        {
+          "t": 3.418,
+          "d": 0.268,
+          "texto": "Pedir"
+        },
+        {
+          "t": 3.699,
+          "d": 0.115,
+          "texto": "el"
+        },
+        {
+          "t": 3.827,
+          "d": 0.383,
+          "texto": "índice"
+        },
+        {
+          "t": 4.222,
+          "d": 0.255,
+          "texto": "dos"
+        },
+        {
+          "t": 4.49,
+          "d": 0.128,
+          "texto": "es"
+        },
+        {
+          "t": 4.63,
+          "d": 0.255,
+          "texto": "pedir"
+        },
+        {
+          "t": 4.898,
+          "d": 0.153,
+          "texto": "una"
+        },
+        {
+          "t": 5.064,
+          "d": 0.497,
+          "texto": "malteada"
+        },
+        {
+          "t": 5.574,
+          "d": 0.128,
+          "texto": "que"
+        },
+        {
+          "t": 5.714,
+          "d": 0.153,
+          "texto": "no"
+        },
+        {
+          "t": 5.88,
+          "d": 0.561,
+          "texto": "existe"
+        },
+        {
+          "t": 7.334,
+          "d": 0.421,
+          "texto": "Usa"
+        },
+        {
+          "t": 7.768,
+          "d": 0.115,
+          "texto": "el"
+        },
+        {
+          "t": 7.895,
+          "d": 0.319,
+          "texto": "uno"
+        }
+      ]
+    },
+    {
+      "id": "cierre",
+      "texto": "¿Cuál te ha pasado? Comenta y sígueme para más Strawberry Code.",
+      "inicio": 59.304,
+      "duracion": 5.556,
+      "fin": 64.86,
+      "palabras": [
+        {
+          "t": 0.101,
+          "d": 0.293,
+          "texto": "Cuál"
+        },
+        {
+          "t": 0.407,
+          "d": 0.089,
+          "texto": "te"
+        },
+        {
+          "t": 0.509,
+          "d": 0.089,
+          "texto": "ha"
+        },
+        {
+          "t": 0.611,
+          "d": 0.548,
+          "texto": "pasado"
+        },
+        {
+          "t": 2.041,
+          "d": 0.383,
+          "texto": "Comenta"
+        },
+        {
+          "t": 2.436,
+          "d": 0.051,
+          "texto": "y"
+        },
+        {
+          "t": 2.5,
+          "d": 0.446,
+          "texto": "sígueme"
+        },
+        {
+          "t": 2.959,
+          "d": 0.204,
+          "texto": "para"
+        },
+        {
+          "t": 3.176,
+          "d": 0.306,
+          "texto": "más"
+        },
+        {
+          "t": 3.495,
+          "d": 0.548,
+          "texto": "Estróberi"
+        },
+        {
+          "t": 4.056,
+          "d": 0.293,
+          "texto": "Cod"
+        }
+      ]
+    }
+  ]
+}

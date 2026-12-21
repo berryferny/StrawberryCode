@@ -1,0 +1,36 @@
+{
+  "voz": "es-MX-DaliaNeural",
+  "total": 45.67,
+  "segmentos": [
+    {
+      "id": "intro",
+      "texto": "Imagina que repartes turnos en tu puesto de malteadas. Con range en Python armas la fila de turnos sin escribirlos uno por uno.",
+      "inicio": 0.0,
+      "duracion": 9.254
+    },
+    {
+      "id": "un_numero",
+      "texto": "Con un solo número, como range de tres, empieza en cero y para antes de tres: cero, uno y dos.",
+      "inicio": 9.254,
+      "duracion": 7.862
+    },
+    {
+      "id": "dos_numeros",
+      "texto": "Con inicio y fin, como range de uno a cuatro, atiendes los turnos uno, dos y tres. El cuatro nunca se incluye.",
+      "inicio": 17.116,
+      "duracion": 9.638
+    },
+    {
+      "id": "tres_numeros",
+      "texto": "Con un tercer número eliges el salto. Range de cero, seis, dos va de dos en dos: cero, dos y cuatro.",
+      "inicio": 26.754,
+      "duracion": 9.326
+    },
+    {
+      "id": "resumen",
+      "texto": "Recuerda: empieza en cero por defecto, el final nunca entra, y el tercer valor es el salto. Sígueme para más Strawberry Code.",
+      "inicio": 36.08,
+      "duracion": 9.59
+    }
+  ]
+}
